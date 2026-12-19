@@ -44,21 +44,3 @@ Crystal Maze is a real-time 3D maze exploration game. The player explores a proc
 9. To create a standalone build, select the target platform in Build Profiles, configure Player Settings, and click Build.
 10. Test the generated build on the presentation computer before submission.
 
-## Graphics Techniques to Explain
-- Directional light with soft shadows and ambient lighting.
-- Built-in Standard shader materials with different colors, metallic/glossiness values, and emission.
-- Third-person camera follow, mouse orbit, smoothing, and sphere-cast collision handling.
-- Animated crystals using rotation and a sine-wave bobbing motion.
-- Rigidbody-based player movement, jumping, and collision handling.
-
-## Known Submission Checks
-- Add at least two actual image textures (for example, wall and floor) if texture mapping is required. The supplied archive did not show image texture files in the Assets tree.
-- Confirm the enemy prefab is placed in the intended scene, has a valid NavMeshAgent, and has a player reference.
-- Confirm audio clips and VFX prefabs are assigned and triggered in gameplay.
-- Test the 10-crystal gate-unlock and exit-victory sequence.
-- Capture screenshots showing the enemy chase, camera orbit, open gate, and victory state.
-- Record a 2–5 minute demo video.
-- Ensure all three members make meaningful Git commits and push the complete project to a public repository or grant instructor access.
-
-## GitHub Setup
-Create a public repository named `CrystalMaze-CSC317` (or another team-approved name). Add the complete Unity project, this README, and a `.gitignore` suitable for Unity. Each member should clone the repository, contribute actual changes, commit with their own Git identity, and push their work. Do not fabricate commit history.
